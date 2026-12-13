@@ -1,0 +1,23 @@
+# TODOs
+
+- Collections, data structures, ArrayList vs LinkedList, LinkedHashMap as LRU, TreeMap, PriorityQueue, ArrayDeque, CopyOnWriteArrayList, fail-fast vs weakly consistent iterators, immutable collections
+- Language fundamentals
+- Modern Java features: Value objects(Vallahala), AOT cache, CDS, Leyden
+- Language fundamentals: string pool, autoboxing, pass-by-value, initialization order, generics and type erasure, etc.
+- JVM internals, perf: memory areas, GC, class loading, JIT, container settings, diagnostics (JFR, jcmd, heap dumps, thread dumps), object layout
+- Modern Java features: records, sealed types, pattern matching
+- SQL
+- Java I/O and networking: NIO, serialization, HttpClient
+- Stream Gatherers
+- Records, sealed types, pattern matching
+- Foreign Function & Memory API
+- Class-File API
+- Generational ZGC and compact object headers
+- Smaller features: flexible constructors, unnamed variables, module imports, simple main
+- Architecture and system design (from the first plan): microservices vs monolith, DDD, event-driven design, resilience, data and caching, observability, and so on
+- Coding practice
+- Architecture and system design (from the first plan)
+- microservices vs monolith, DDD
+- event-driven design
+- resilience
+- data and caching
